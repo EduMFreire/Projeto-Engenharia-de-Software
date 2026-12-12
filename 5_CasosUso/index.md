@@ -1,6 +1,6 @@
-**João Pedro**
+# Caso de Uso: Publicar Enquete de Disponibilidade
 
-**Caso de Uso: Publicar Enquete de Disponibilidade.** 
+**João Pedro**
 
 Descrição Geral: Permite que o líder do ministério configure e publique uma enquete para coletar a disponibilidade dos voluntários em dias específicos, definindo o período abrangido e o prazo para resposta. 
 
@@ -8,7 +8,7 @@ Atores: Líder do ministério.
 
 Início: Líder do Ministério solicita a criação de uma nova enquete de disponibilidade. 
 
-Fluxo Típico:
+## Fluxo Típico
 
 | Nº  | Ação                                                                                                                          |
 | :-- | :---------------------------------------------------------------------------------------------------------------------------- |
@@ -19,7 +19,7 @@ Fluxo Típico:
 | 5   | Executar *Notificar voluntário*.                                                                                              |
 | 6   | Sistema informa que a enquete foi publicada com sucesso.                                                                      |
 
-Fluxos Alternativos:
+## Fluxos Alternativos
 
 **Alternativa 1:** Caso o período de resposta seja inválido ou a data final seja anterior à inicial. 
 
@@ -31,17 +31,17 @@ Fluxos Alternativos:
 | 3   | Sistema destaca os campos pendentes e solicita o preenchimento antes de publicar. |
 | :-- | :-------------------------------------------------------------------------------- |
 
-**Carlos Augusto**
+# Caso de Uso:  Montar Escala
 
-**Caso de Uso:  Montar Escala**
+**Carlos Augusto**
 
 Descrição Geral: Permite que o líder do ministério monte a escala de um período, atribuindo voluntários às funções de cada dia com base nas respostas da enquete de disponibilidade. Depois de montada, a escala fica aguardando aprovação.
 
 Atores: Líder do ministério.
 
-Início**:** Líder do Ministério solicita a montagem de uma nova escala.
+Início: Líder do Ministério solicita a montagem de uma nova escala.
 
-Fluxo Típico:
+## Fluxo Típico
 
 | Nº  | Ação                                                                                                                                                                    |
 | :-- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -53,7 +53,7 @@ Fluxo Típico:
 | 6   | Sistema registra a escala com status "aguardando aprovação".                                                                                                            |
 | 7   | Sistema informa que a escala foi montada com sucesso.                                                                                                                   |
 
-Fluxos Alternativos:
+## Fluxos Alternativos
 
 **Alternativa 1:** Caso não exista enquete encerrada para o período.
 
