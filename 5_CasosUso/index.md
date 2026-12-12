@@ -120,3 +120,70 @@ Início: Líder do ministério solicita a montagem de uma nova escala.
 | 3   | Líder do ministério seleciona que deseja salvar a escala mesmo assim.                                                     |
 | 4   | Sistema registra a escala com status "aguardando aprovação".                                                              |
 | 5   | Sistema informa que a escala foi editada com sucesso.                                                                     |
+
+# Caso de Uso: Aprovar e Divulgar Escala
+
+**Marco Antonio**
+
+Descrição Geral: Permite que o líder do ministério revise uma escala que está aguardando aprovação, seja ela gerada automaticamente pelo sistema ou editada manualmente, e a aprove para divulgação aos voluntários. Ao divulgar, o líder pode anexar links do Google Drive com o material das aulas e escolher os canais de envio. O sistema também agenda os lembretes que serão enviados uma semana antes de cada atuação.
+
+Atores: Líder do ministério (principal); Voluntário (recebe a escala e os lembretes).
+
+Início: Líder do ministério solicita a revisão de uma escala aguardando aprovação.
+
+## Fluxo Típico
+
+| Nº | Ação |
+| --- | --- |
+| 1 | Sistema exibe as escalas com status “aguardando aprovação”. |
+| 2 | Líder do ministério seleciona a escala que deseja revisar. |
+| 3 | Sistema exibe a escala completa (dia, ocasião, classe, função e voluntário) e as opções “Aprovar”, “Editar” e “Rejeitar”. |
+| 4 | Líder do ministério informa que deseja aprovar a escala. |
+| 5 | Sistema solicita, opcionalmente, os links do Google Drive por aula e os canais de envio (app, e-mail, WhatsApp). |
+| 6 | Líder do ministério informa os links (se houver) e os canais de envio. |
+| 7 | Sistema valida os links informados, registra a escala com status “aprovada” e a torna visível aos voluntários no app. |
+| 8 | Executar *Notificar voluntário* (envio da escala aos escalados pelos canais escolhidos). |
+| 9 | Sistema agenda os lembretes para uma semana antes da data de cada atuação da escala. |
+| 10 | Sistema informa que a escala foi aprovada e divulgada com sucesso. |
+
+## Fluxos Alternativos
+
+**Alternativa 1:** Caso não exista escala aguardando aprovação.
+
+| Nº | Ação |
+| --- | --- |
+| 1 | Sistema informa que não há escalas pendentes de aprovação e encerra o caso de uso. |
+
+**Alternativa 2:** Caso a escala tenha funções “a definir”.
+
+| Nº | Ação |
+| --- | --- |
+| 4 | Sistema lista as funções “a definir” e pergunta se o líder autoriza a divulgação assim mesmo ou prefere voltar. |
+| 5 | Se o líder autorizar, segue para o passo 5 do fluxo típico, mantendo o texto “a definir” no lugar do nome do voluntário. Caso contrário, retorna ao passo 3. |
+
+**Alternativa 3:** Caso o líder deseje ajustar a escala antes de aprovar.
+
+| Nº | Ação |
+| --- | --- |
+| 4 | Líder do ministério informa que deseja editar a escala. |
+| 5 | Executar *Editar escala*. Ao concluir, retorna ao passo 3. |
+
+**Alternativa 4:** Caso o líder rejeite a escala.
+
+| Nº | Ação |
+| --- | --- |
+| 4 | Líder do ministério informa que deseja rejeitar a escala. |
+| 5 | Sistema pede confirmação. |
+| 6 | Se o líder confirmar, o sistema registra a escala com status “rejeitada”, informa que uma nova escala poderá ser gerada por meio de *Montar escala* e encerra o caso de uso. Caso contrário, retorna ao passo 3. |
+
+**Alternativa 5:** Caso algum link do Google Drive informado seja inválido.
+
+| Nº | Ação |
+| --- | --- |
+| 7 | Sistema destaca o link inválido, solicita a correção e retorna ao passo 6. |
+
+**Alternativa 6:** Caso o envio falhe para algum voluntário ou canal.
+
+| Nº | Ação |
+| --- | --- |
+| 8 | Sistema registra a falha, mantém a escala como “aprovada”, informa ao líder quais voluntários ou canais não foram notificados e oferece a opção de reenviar. |
