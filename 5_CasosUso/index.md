@@ -92,22 +92,31 @@ Início: Líder do ministério solicita a montagem de uma nova escala.
 
 ## Fluxo Típico
 
-| Nº  | Ação                                                                                                                                                                    |
-| :-- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 3   | Sistema exibe os dias do período, as funções a preencher em cada dia e os voluntários que se declararam disponíveis para cada data.                                     |
-| 4   | Líder do ministério atribui voluntários às funções de cada dia.                                                                                                         |
-| 5   | Sistema valida as atribuições: verifica se cada voluntário está disponível na data, se não há conflito de horário e se todas as funções obrigatórias foram preenchidas. |
+| Nº  | Ação                                                                                                                                         |
+| :-- | :------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | Sistema exibe os dias do período, e um botão "Salvar".                                                                                       |
+| 2   | Líder do ministério clica em um dia.                                                                                                         |
+| 3   | Sistema exibe as funções preenchidas e a preencher naquele dia.                                                                              |
+| 4   | Líder do ministério clica em uma função.                                                                                                     |
+| 5   | Sistema exibe todos os voluntários, destacando os que estão aptos para aquela função e declararam disponibilidade para aquele dia.           |
+| 6   | Líder do ministério seleciona um voluntário.                                                                                                 |
+| 7   | Sistema atribui o voluntário escolhido à função escolhida no dia escolhido, removendo o voluntário anterior (se houver), e volta ao passo 1. |
 
 ## Fluxos Alternativos
 
-**Alternativa 3:** Caso o líder atribua um voluntário que não marcou disponibilidade para aquela data. 
+**Alternativa 2:** Caso o líder clique em "Salvar". 
 
-| Nº  | Ação                                                                                                                       |
-| :-- | :------------------------------------------------------------------------------------------------------------------------- |
-| 5   | Sistema alerta que o voluntário não está disponível na data e solicita confirmação ou nova atribuição. Retorna ao passo 4. |
+| Nº  | Ação                                                                                                                                                                    |
+| :-- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2   | Sistema valida as atribuições: verifica se cada voluntário está disponível na data, se não há conflito de horário e se todas as funções obrigatórias foram preenchidas. |
+| 3   | Não havendo problema, sistema registra a escala com status "aguardando aprovação".                                                                                      |
+| 4   | Sistema informa que a escala foi editada com sucesso.                                                                                                                   |
 
-**Alternativa 4:** Caso o mesmo voluntário seja atribuído a mais de uma função no mesmo horário. 
+**Alternativa 2:** Caso o líder clique em "Salvar", e haja algum problema na escala (voluntário atribuído a uma data em que está indisponível, conflito de horário, etc.).
 
-| Nº  | Ação                                                        |
-| :-- | :---------------------------------------------------------- |
-| 5   | Sistema destaca o conflito de horário e retorna ao passo 4. |
+| Nº  | Ação                                                                                                                      |
+| :-- | :------------------------------------------------------------------------------------------------------------------------ |
+| 2   | Sistema informa os problemas na escala, e pergunta se o líder do ministério deseja salvar a escala mesmo assim ou voltar. |
+| 3   | Líder do ministério seleciona que deseja salvar a escala mesmo assim.                                                     |
+| 4   | Sistema registra a escala com status "aguardando aprovação".                                                              |
+| 5   | Sistema informa que a escala foi editada com sucesso.                                                                     |
