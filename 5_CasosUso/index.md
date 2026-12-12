@@ -1,3 +1,7 @@
+# Diagrama de Casos de Uso
+
+![diagrama_casos_uso](diagrama_casos_uso.jpeg)
+
 # Caso de Uso: Publicar Enquete de Disponibilidade
 
 **João Pedro**
