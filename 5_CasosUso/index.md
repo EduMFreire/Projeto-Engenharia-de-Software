@@ -74,13 +74,13 @@ Início: Líder do ministério solicita a montagem de uma nova escala.
 | :-- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 3   | Sistema alerta que as respostas podem estar incompletas e pergunta se o líder deseja continuar. Se o líder confirmar, segue para o passo 3. Caso contrário, retorna ao passo 1. |
 
-**Alternativa 5:** Caso alguma função obrigatória fique sem voluntário.
+**Alternativa 3:** Caso alguma função obrigatória fique sem voluntário.
 
 | Nº  | Ação                                                                              |
 | :-- | :-------------------------------------------------------------------------------- |
 | 5   | Sistema exibe as funções não preenchidas como "a definir" e segue para o passo 5. |
 
-**Alternativa 7**: Caso o líder do ministério informe que quer editar a escala manualmente.
+**Alternativa 4**: Caso o líder do ministério informe que quer editar a escala manualmente.
 
 | Nº  | Ação                      |
 | :-- | :------------------------ |
@@ -104,7 +104,7 @@ Início: Líder do ministério solicita a montagem de uma nova escala.
 
 ## Fluxos Alternativos
 
-**Alternativa 2:** Caso o líder clique em "Salvar". 
+**Alternativa 1:** Caso o líder clique em "Salvar". 
 
 | Nº  | Ação                                                                                                                                                                    |
 | :-- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
