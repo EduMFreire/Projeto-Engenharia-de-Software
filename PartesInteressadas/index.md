@@ -1,3 +1,5 @@
+# Partes Interessadas
+
 | Parte Interessada                     | Necessidades (What)                                                                           | Motivações (Why)                                                                                                         | Poder | Influência | Legitimidade | Urgência | Interesse | Engajamento |
 | ------------------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ----- | ---------- | ------------ | -------- | --------- | ----------- |
 | Pastor                                | Coordenar os diversos ministérios da igreja                                                   | Evitar qualquer desordem ou conflito                                                                                     | ALTO  | MÉDIA      | ALTA         | BAIXA    | MÉDIO     | NEUTRO      |
